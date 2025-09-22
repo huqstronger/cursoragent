@@ -1,0 +1,1 @@
+For coursor agent connection
